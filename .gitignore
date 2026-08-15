@@ -1,0 +1,5 @@
+# Simulation build artifacts
+sim/*.vvp
+sim/*.vcd
+sim/uart_tb
+sim/uart_tb.exe
